@@ -9,5 +9,5 @@ public class Week7Lab5Application {
     public static void main(String[] args) {
         SpringApplication.run(Week7Lab5Application.class, args);
     }
-    // Code change to commit 
+    // Code change to commit
 }
