@@ -34,4 +34,9 @@ public class PersonService {
         return personRepository.save(updatedPerson);
     }
 
+    public void delete(String employeeId){
+        Person toDelete = personRepository.findByEmployeeId(employeeId).orElseThrow(() -> new IllegalArgumentException("Person with id " + employeeId + "not found"));
+        personRepository.delete(toDelete);
+    }
+
 }
